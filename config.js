@@ -1,9 +1,8 @@
-// Modifier ce fichier pour ajouter les souvenirs ou connecter le formulaire.
+// Garder les photos et leur configuration si elles ont déjà été ajoutées.
 window.VH_CONFIG = {
-  rsvpUrl: '', // URL /exec de l'application Web Apps Script après son déploiement.
-  heure: '', // Exemple : '18 h 30' uniquement après confirmation.
+  rsvpUrl: 'https://script.google.com/macros/s/AKfycbxiAvtgWj6QqSR-_BR9IrSJv0vxdS5i7J99af4AxVPl26jNZycT3U6BscbCQcUQFfiKaA/exec',
+  heure: '19 h',
   souvenirs: [
     // { image: 'photos/barbecue.jpg', titre: 'Le barbecue', texte: 'Un moment de fraternité.' },
-    // { image: 'photos/cinema.jpg', titre: 'La soirée cinéma', texte: '30 octobre 2026' },
   ]
 };
